@@ -1,0 +1,31 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "glyn-stevens", email = "glynst@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+
+[build-system]
+requires = ["uv_build>=0.13.11,<0.14.0"]
+build-backend = "uv_build"
+
+
+[tool.ruff.lint]
+select = [
+    "E", "F",   # pycodestyle errors, pyflakes
+    "I",        # import sorting
+    "UP",       # modernise syntax
+    "B",        # bugbear (likely bugs)
+    "SIM",      # simplifications
+    "C4",       # comprehension improvements
+    "PT",       # pytest style
+]
