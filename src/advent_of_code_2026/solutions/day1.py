@@ -9,13 +9,13 @@ def solve() -> None:
     print("Result part b", solve_b(load_input(INPUT)))
 
 
-def solve_a(input: list[str]) -> int:
-    sorted_values = _sort_by_occurance(input)
+def solve_a(input_: list[str]) -> int:
+    sorted_values = _sort_by_occurance(input_)
     return sorted_values[-1] * sorted_values[-2] * sorted_values[-3]
 
 
-def solve_b(input: list[str]) -> int:
-    sorted_values = _sort_by_occurance(input)
+def solve_b(input_: list[str]) -> int:
+    sorted_values = _sort_by_occurance(input_)
     return sorted_values[0] * sorted_values[1] * sorted_values[2]
 
 

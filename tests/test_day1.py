@@ -8,7 +8,7 @@ def test_part_a():
 
 def test_part_b():
     assert solve_b(load_input(TEST_INPUT)) == 193050
-    assert solve_b(load_input(INPUT)) == 0
+    assert solve_b(load_input(INPUT)) == 205555632
 
 
 
