@@ -1,8 +1,11 @@
 import os
 from pathlib import Path
-from httpx import Client
+
 from dotenv import load_dotenv
+from httpx import Client
+
 SESSION_ENV_VAR = "SESSION_TOKEN"
+
 
 def load_input(name: str) -> list[str]:
     with open(
@@ -10,12 +13,15 @@ def load_input(name: str) -> list[str]:
     ) as f:
         return f.readlines()
 
+
 def fetch_input(day: int) -> list[str]:
     load_dotenv()
     session_token = os.getenv(SESSION_ENV_VAR)
     if not session_token:
-        raise ValueError(f"Set env var called {SESSION_ENV_VAR} to your AoC session token")
-    headers = {'Cookie': 'session=' + session_token}
+        raise ValueError(
+            f"Set env var called {SESSION_ENV_VAR} to your AoC session token"
+        )
+    headers = {"Cookie": "session=" + session_token}
     client = Client(headers=headers)
     url = f"https://adventofcode.com/2026/day/{day}/input"
     response = client.get(url)

@@ -1,14 +1,17 @@
 from advent_of_code_2026.helpers import fetch_input
 
-DAY=2
+DAY = 2
+
 
 def solve() -> None:
-    print("Result part a", solve_a(fetch_input(DAY)))
-    print("Result part b", solve_b(fetch_input(DAY)))
+    input_ = fetch_input(DAY)
+    print("Result part a", solve_a(input_))
+    print("Result part b", solve_b(input_))
 
 
 def solve_a(input_: list[str]) -> int:
     return 1
+
 
 def solve_b(input_: list[str]) -> int:
     return 1
