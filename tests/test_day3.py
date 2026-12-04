@@ -1,4 +1,3 @@
-
 from advent_of_code_2026.helpers import fetch_input, load_input
 from advent_of_code_2026.solutions.day3 import DAY, solve_a, solve_b
 
