@@ -34,14 +34,16 @@ def smallest_repeating_sequence(line: str) -> str:
     if not sequence:
         return WILD
     for pattern_length in range(1, len(sequence) + 1):
-        pattern = sequence[0:pattern_length]
+        pattern: str = sequence[0:pattern_length]
         remaining = sequence[pattern_length:]
         while remaining:
-            if not (pattern := amalgamate(pattern, remaining[0:pattern_length])):
+            if not (candidate := amalgamate(pattern, remaining[0:pattern_length])):
                 break
+            pattern = candidate
             remaining = remaining[pattern_length:]
         if not remaining:
             return pattern
+    raise ValueError
 
 
 def solve_a(input_: list[str]) -> int:
