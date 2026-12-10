@@ -49,9 +49,9 @@ def find_requested_id_coord(
     requested_id: int,
 ) -> Coord:
     actual_vec_12 = location_by_node[2] - location_by_node[1]
-    actual_vec_13 = location_by_node[3] - location_by_node[1]
+    actual_vec_13 = location_by_node[3] - location_by_node[1]  # noqa: F841 - should be needed but did manually
     requested_vec_12 = coord_2 - coord_1
-    requested_vec_13 = coord_3 - coord_1
+    requested_vec_13 = coord_3 - coord_1  # noqa: F841 - should be needed but did manually
     if actual_vec_12.x == abs(requested_vec_12.x):
         if actual_vec_12.y == requested_vec_12.y:
             T = [[1, 0], [0, 1]]

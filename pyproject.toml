@@ -11,6 +11,7 @@ dependencies = [
     "dotenv>=0.9.9",
     "httpx>=0.29.0",
     "mypy>=2.4.1",
+    "numpy>=2.5.5",
     "pytest>=9.2.0",
     "regex-spm>=1.0.0",
     "ruff>=0.17.6",
