@@ -35,7 +35,7 @@ def parse(line: str) -> Callable[[int], int]:
         case _:
             return lambda a: a
 
-def operator_func()
+def operator_func(operator: str, ) -> Callable[[int], int]:
     def fun(acc: int) -> int:
         if m[2] == ">":
 
